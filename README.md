@@ -28,6 +28,8 @@ Version 0.1.1 selects helper 0.8.1, which fixes Linux preparation on CPUs withou
 AVX. Existing v2 data stays in place during this patch upgrade; only a first
 v1-to-v2 transition requires fresh storage and the stopped-service backup below.
 
+For an authorized release, push a new `vX.Y.Z` tag. GitHub Actions runs CI and publishes the release. Downloads are GitHub's source archives.
+
 ## Requirements
 
 - A Linux controller, including WSL, with Python 3.13 or newer and OpenSSH.
