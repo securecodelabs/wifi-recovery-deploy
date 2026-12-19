@@ -1,4 +1,4 @@
-# wifi-recovery-deploy-public
+# wifi-recovery-deploy
 
 Version **0.3.3**. See the [matched v2 releases, examples and upgrade procedure](docs/v2-release.md).
 
@@ -52,8 +52,8 @@ library paths in `wifi_runtime_library_dirs`, for example `[/opt/rocm/lib]`.
 ## Deploy
 
 ```sh
-git clone https://github.com/securecodelabs/wifi-recovery-deploy-public.git
-cd wifi-recovery-deploy-public
+git clone https://github.com/securecodelabs/wifi-recovery-deploy.git
+cd wifi-recovery-deploy
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -164,9 +164,9 @@ Deployment runs locally and needs no GitHub Actions workflow or container image.
 Testing and deployment run from your controller. The repository uses Apache-2.0;
 downloaded artifacts retain their own licenses and notices.
 
-Sources: [public API](https://github.com/securecodelabs/wifi-recovery-api-public),
-[public CLI](https://github.com/securecodelabs/wifi-recovery-client-public),
-[public engine](https://github.com/securecodelabs/wifi-gpu-public),
+Sources: [API](https://github.com/securecodelabs/wifi-recovery-api),
+[CLI](https://github.com/securecodelabs/wifi-recovery-client),
+[engine](https://github.com/securecodelabs/wifi-gpu),
 [AMD package index](https://repo.radeon.com/rocm/apt/7.2/dists/noble/main/binary-amd64/Packages).
 
 ## V2 settings and isolated acceptance
